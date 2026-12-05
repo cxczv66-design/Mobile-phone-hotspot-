@@ -1,0 +1,6 @@
+{
+  "name": "RelayLink",
+  "description": "Wi-Fi Direct HTTP/HTTPS proxy bridge with Shizuku network diagnostics and client setup guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

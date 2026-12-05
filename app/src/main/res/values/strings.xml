@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">RelayLink</string>
+    <string name="app_subtitle">Wi-Fi Direct 代理与 VPN 桥接</string>
+
+    <!-- Roles -->
+    <string name="role_host">手机A · 共享主机</string>
+    <string name="role_client">手机B · VPN 接入端</string>
+
+    <!-- Permissions -->
+    <string name="perm_title">需要 Wi-Fi Direct 权限</string>
+    <string name="perm_desc_api33">需要授予「附近设备 (NEARBY_WIFI_DEVICES)」与通知权限，用于创建或发现 Wi-Fi Direct 组及保持后台服务存活。</string>
+    <string name="perm_desc_legacy">Android 12 及以下系统需要「精确位置 (ACCESS_FINE_LOCATION)」权限以扫描和建立 Wi-Fi Direct 连接。</string>
+    <string name="perm_grant_btn">授权 Wi-Fi Direct 权限</string>
+
+    <!-- Status Badges -->
+    <string name="status_p2p_active">P2P 组已建立</string>
+    <string name="status_p2p_idle">P2P 未启动</string>
+
+    <!-- Hardware Concurrency & Error Alerts -->
+    <string name="err_concurrency_title">硬件并发与前置检查警告</string>
+    <string name="err_concurrency_msg">您的手机不支持Wi-Fi并发，wlan0 已在启动 Wi-Fi Direct 后断开。建议改用移动数据作为后备出口，或尝试 USB 共享。</string>
+    <string name="btn_dismiss">我知道了</string>
+    <string name="btn_retry_check">重新检测</string>
+    <string name="btn_use_mobile_fallback">改用移动数据后备</string>
+
+    <!-- Host Controls -->
+    <string name="section_link_control">链路与代理控制</string>
+    <string name="btn_create_group">创建 Wi-Fi Direct 组</string>
+    <string name="btn_remove_group">解散 P2P 组</string>
+    <string name="btn_start_proxy">启动 HTTP/HTTPS 代理</string>
+    <string name="btn_stop_proxy">停止代理服务</string>
+    <string name="label_proxy_port">代理端口</string>
+    <string name="label_group_owner_ip">Group Owner 地址</string>
+    <string name="label_p2p_ssid">Direct 网络名称</string>
+    <string name="label_p2p_pass">Direct 密码</string>
+
+    <!-- Host Event Log -->
+    <string name="section_event_log">主机事件日志 (Event Log)</string>
+    <string name="btn_clear_log">清除日志</string>
+
+    <!-- Client VPN & Setup Guide -->
+    <string name="section_client_vpn">全局 VPN 接管 (免手动配代理)</string>
+    <string name="btn_start_vpn">开启全局 RelayLink VPN</string>
+    <string name="btn_stop_vpn">断开 RelayLink VPN</string>
+    <string name="vpn_desc">通过标准 VpnService 拦截手机B全部流量（包括不遵循系统代理的游戏、Instagram、YouTube 等应用），自动经由手机A代理 (192.168.49.1:8080) 转发。</string>
+    <string name="section_client_guide">手机B 代理端点与备用手动设置</string>
+    <string name="btn_copy_proxy">复制代理设置</string>
+    <string name="btn_open_wifi_settings">打开系统 Wi-Fi 设置</string>
+    <string name="btn_discover_peers">扫描附近的 RelayLink 主机</string>
+    <string name="btn_stop_discover">停止扫描</string>
+    <string name="btn_connect_peer">连接</string>
+
+    <!-- Compatibility Warning -->
+    <string name="compat_warning_title">全局 VPN 与手动代理说明</string>
+    <string name="compat_warning_body">开启手机B的「RelayLink VPN」后，大多数 TCP 应用（浏览器、社交、流媒体）可无需手动配代理直接上网；部分重度依赖原生 UDP QUIC/P2P 打洞的实时游戏可能仍存在延迟或限制。若仅使用系统手动代理，则仅浏览器等支持代理的应用可用。</string>
+
+    <!-- Shizuku Diagnostics -->
+    <string name="section_shizuku">Shizuku 路由与接口前置检查</string>
+    <string name="shizuku_not_installed">未检测到 Shizuku（已启用降级模式）</string>
+    <string name="shizuku_not_running">Shizuku 服务未启动（已启用降级模式）</string>
+    <string name="shizuku_perm_needed">等待授予 Shizuku 权限</string>
+    <string name="shizuku_degraded_hint">降级模式：无需 Shizuku 也可运行代理核心（已通过 Network.bindSocket 强制绑定 wlan0 出口），但无法执行底层 ip rule/ip route 与前置接口核验。</string>
+    <string name="btn_request_shizuku">请求 Shizuku 授权</string>
+    <string name="btn_run_diag">前置检查 (wlan0/p2p0)</string>
+    <string name="btn_apply_route">执行 Shizuku 路由规则</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">RelayLink 代理服务</string>
+    <string name="notif_title">RelayLink 主机代理运行中</string>
+    <string name="notif_vpn_channel_name">RelayLink 客户端 VPN</string>
+    <string name="notif_vpn_title">RelayLink 全局 VPN 已连接</string>
+</resources>
